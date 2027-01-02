@@ -1,6 +1,17 @@
-<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DSA Studio · IT3011</title>
-<link rel="stylesheet" href="web/style.css">
-<header><div class="wrap row"><b class="brand" onclick="home(0)"><svg width="33" height="33" viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#5949df"/><path d="M9 23L17 10L25 23" fill="none" stroke="white" stroke-width="2"/><g fill="white"><circle cx="9" cy="23" r="3.5"/><circle cx="25" cy="23" r="3.5"/><circle cx="17" cy="10" r="3.5"/></g></svg>DSA Studio</b><nav></nav><small id="saved">Lưu trên máy</small></div></header>
-<main class="wrap"></main>
-
-<script src="web/data.js"></script><script src="web/app.js"></script></html>
+<!doctype html><html lang="vi"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BaChuE6 · Kho ôn thi</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f6f7fc;color:#191e38;font:16px/1.5 "Segoe UI",sans-serif;max-width:1050px;padding:0 5%}header,article,footer{display:flex;align-items:center;gap:14px}header{padding:28px 0;border-bottom:1px solid #dedfeb;font-size:22px;font-weight:750}i{font-style:normal;background:#5949df;color:white;padding:5px 10px;border-radius:12px}h1{font-size:clamp(32px,5vw,50px);letter-spacing:-.04em;margin:65px 0 26px}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:22px}a{display:flex;flex-direction:column;text-decoration:none;background:white;color:inherit;padding:28px;border-radius:23px;border:1px solid #e1e2ef;transition:.2s}a:hover,a:focus-visible{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 28px #30305f12}article,footer{color:var(--c);font-weight:650}svg{width:72px;height:56px;margin-left:auto;stroke:currentColor;fill:none;stroke-width:3}h2{line-height:1.25;margin:25px 0 10px;font-size:25px}p{margin:0 0 32px;color:#666c86}footer{margin-top:auto;padding-top:19px;border-top:1px solid #ececf5}b{margin-left:auto;font-size:22px}small{display:block;color:#686d83;margin:26px 0}
+</style><header><i>E6</i> BaChuE6</header><h1>Chọn môn ôn tập</h1><main></main><small>Tiến độ từng môn được lưu riêng trên trình duyệt này.</small>
+<script>
+const subjects=[
+['IT3011','Cấu trúc dữ liệu và thuật toán','DSA.html','29 đề và bộ bài tập · 525 mục','#5844d8','M36 8L12 29V48M36 8L60 29V48M12 29L32 48M60 29L44 48'],
+['IT3421','Điện tử','DTT.html','2 đề · 112 câu trắc nghiệm','#087965','M0 28H18V8L56 28L18 48V28M56 28H72M62 28V3H9V28']
+]
+for(const [id,name,url,details,color,path] of subjects){
+ const a=document.createElement('a')
+ a.href=url
+ a.style.setProperty('--c',color)
+ a.innerHTML='<article>'+id+'<svg viewBox="0 0 72 56"><path d="'+path+'"/></svg></article><h2>'+name+'</h2><p>'+details+'</p><footer>Vào ôn tập <b>→</b></footer>'
+ document.querySelector('main').append(a)
+}
+</script></html>
